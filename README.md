@@ -27,9 +27,6 @@ This project uses two sentence completion datasets:
 
 ```
 ├── README.md
-├── english_dataset_processed.csv    # English sentence completion data
-├── german_dataset_processed.csv     # German sentence completion data
-│
 ├── entropy_stability/               # Human entropy stability analysis
 │   ├── entropy_processor.py         # Utils for bootstrap and stability
 │   ├── get_entropy.ipynb            # Run bootstrap simulations on response data
