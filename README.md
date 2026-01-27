@@ -1,6 +1,9 @@
 # Entropy Analysis: Human vs. LLM Predictions
 
-This project investigates response diversity and predictability across English and German language data. It provides a framework for analyzing and comparing entropy in human sentence completion responses against Large Language Model (LLM) predictions. 
+This repository contains the code and relevant data for the article: Can LLMs capture stable human-generated sentence entropy measures? 
+By analyzing both an English and German sentence completion datasets, the aim is to research two main questions: 
+1. How many human responses are required to obtain stable, reliable estimates of sentence-level entropy in cloze tasks?
+2. To what extent can entropy values derived from large language models (LLMs) approximate these human-derived benchmarks?
 
 ## Overview
 
