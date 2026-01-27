@@ -1,0 +1,15 @@
+,Bias,MAE,CCC
+gpt2-xl,1.638,1.71,0.229
+german-gpt2,1.66,1.889,0.273
+roberta-base,0.956,1.316,0.318
+GottBERT_base_best,1.203,1.564,0.328
+Llama-2-7b-chat-hf (English data),0.4,1.037,0.467
+Llama-2-7b-chat-hf (German data),0.747,1.457,0.324
+gpt-4o (English data) [entropy_logit_clog],-0.396,0.883,0.407
+gpt-4o (English data) [entropy_freq_cfreq],-0.614,0.982,0.513
+gpt-4o (English data) [entropy_logit_cfreq],-1.539,1.593,0.227
+gpt-4o (English data) [entropy_freq_clog],1.064,1.229,0.337
+gpt-4o (German data) [entropy_logit_clog],-1.04,1.3,0.475
+gpt-4o (German data) [entropy_freq_cfreq],-0.795,1.052,0.689
+gpt-4o (German data) [entropy_logit_cfreq],-1.798,1.833,0.326
+gpt-4o (German data) [entropy_freq_clog],1.407,1.555,0.424
