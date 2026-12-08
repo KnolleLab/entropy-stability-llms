@@ -1,0 +1,15 @@
+Model,Dataset,Architecture,Training,Bias,MAE,CCC
+gpt2-xl,English,Autoregressive,Base,0.203,1.086,0.422
+german-gpt2,German,Autoregressive,Base,0.352,1.352,0.472
+roBERTa-base,English,Masked,Base,-0.534,1.175,0.331
+GottBERT_base,German,Masked,Base,-0.238,1.372,0.425
+Qwen2.5-1.5B,English,Autoregressive,Base,-0.37,1.067,0.37
+Qwen2.5-1.5B,German,Autoregressive,Base,0.444,1.345,0.458
+Llama-2-7b-chat,English,Autoregressive,Instruction-tuned,-1.008,1.267,0.352
+Llama-2-7b-chat,German,Autoregressive,Instruction-tuned,-0.994,1.494,0.385
+Llama-2-7b,English,Autoregressive,Base,0.025,0.95,0.552
+Llama-2-7b,German,Autoregressive,Base,0.149,1.183,0.573
+"GPT-4o, simulation prompt",English,Autoregressive,Instruction-tuned,-0.614,0.982,0.513
+"GPT-4o, simulation prompt",German,Autoregressive,Instruction-tuned,-0.795,1.052,0.689
+"GPT-4o, neutral prompt",English,Autoregressive,Instruction-tuned,-1.129,1.241,0.373
+"GPT-4o, neutral prompt",German,Autoregressive,Instruction-tuned,-1.218,1.311,0.567

@@ -1,0 +1,11 @@
+,mean,min
+gpt2-xl,0.9895,0.8582
+german-gpt2,0.9763,0.8429
+roberta-base,0.9983,0.9185
+GottBERT_base_best,0.9949,0.9151
+Qwen-2.5-1.5B (English data),0.9968,0.9464
+Qwen-2.5-1.5B (German data),0.9852,0.8949
+llama base (English data),0.9947,0.8917
+llama base (German data),0.9888,0.8913
+llama chat (English data),0.9988,0.9526
+llama chat (German data),0.9962,0.9384

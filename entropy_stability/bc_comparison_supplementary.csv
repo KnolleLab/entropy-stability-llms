@@ -1,0 +1,10 @@
+Metric,German Plug-in,German BC,English Plug-in,English BC
+Pearson r (plug-in vs. BC),0.99981,—,0.99972,—
+p-value,0.00e+00,—,0.00e+00,—
+MAD (bits),0.1304,—,0.1192,—
+Correction mean ± SD (bits),0.1304 ± 0.0998,—,0.1192 ± 0.0706,—
+% converged,97.9,99.2,97.7,99.5
+80th pct responses,94,81,71,61
+90th pct responses,111,96,81,71
+High-H mean responses,86.7,73.2,66.7,55.8
+Low-H mean responses,19.1,17.8,21.1,19.0

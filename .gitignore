@@ -6,6 +6,17 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
+# Large local bootstrap output (not versioned)
+/entropy_llm/llm_bootstrap_*/
+/entropy_stability/cache/
+/human_bootstrap/
+*.npz
+
+# Word documents and Office lock / temp files
+*.docx
+~$*
+~WRL*.tmp
+
 # VS Code settings
 .vscode/
 
@@ -20,3 +31,16 @@ env/
 .venv/
 venv/
 ENV/
+
+# Colab copy with tokens in it (never commit)
+/entropy_llm/entropy_hf_collab.ipynb
+
+# Third-party French and Spanish norms: download from the original sources (see README)
+/raw_french_brunel.xlsx
+/raw_spanish.xlsx
+/french_processed.csv
+/spanish_processed.csv
+
+# Figures: only the PDFs are versioned (Figure 2 exists only as PNG)
+/figures/*.png
+!/figures/2_model_comparison.png
